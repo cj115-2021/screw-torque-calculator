@@ -1,0 +1,25 @@
+# 临时预览/截图
+_preview*.png
+_gui_preview*.png
+_fix_preview*.png
+_exe_preview*.png
+_title_preview*.png
+*.tmp
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec
+
+# 计算书导出
+丝杠扭矩计算书_*.txt
+
+# 工作区其他项目文件（非本程序）
+*.pdf
+*.md
+!README.md
+IST_SSRF_ETH/
